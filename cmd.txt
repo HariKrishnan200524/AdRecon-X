@@ -1,0 +1,10 @@
+python adreconx.py 
+
+=== ADReconX :: Red Team AD Reconnaissance ===
+Enter Domain Controller IP: 192.168.56.10
+Enter Domain Username (corp\user): corp\usera
+Enter Password: Password@123
+
+[+] Active Directory Root Discovery
+ Forest Root Naming Context : DC=corp,DC=local
+ Domain Naming Context      : DC=corp,DC=local

@@ -1,0 +1,8 @@
+venv/
+output/
+reports/
+password
+__pycache__/
+*.pyc
+.env
+*.log
